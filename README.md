@@ -9,7 +9,7 @@
 
 A modern, single-page landing site for an AI chat product. It is built as a front-end showcase with React, Vite, TypeScript, and Tailwind CSS. The project is aimed at learning and reuse: you get a full landing layout (hero, features, pricing, roadmap, footer), scroll-based animations with Framer Motion, a responsive header with mobile menu, and a data-driven structure so you can adapt content and styling without touching every component. No backend or API is required—everything runs in the browser. Below you’ll find how to run it, how it’s structured, and how to reuse or extend it for your own projects.
 
-- **Live Demo:** [https://brainwave-ui-landing.vercel.app/](https://brainwave-ui-landing.vercel.app/)
+
 
 ![Screenshot 2025-07-30 at 13 26 23](https://github.com/user-attachments/assets/56060732-b01f-4ed0-955c-76247b9d1ebe)
 ![Screenshot 2025-07-30 at 13 26 45](https://github.com/user-attachments/assets/577eca3a-a04e-46c5-b0b9-7c2e0ab7de94)
@@ -356,14 +356,6 @@ This project is licensed under the [MIT License](https://opensource.org/licenses
 
 ---
 
-## Happy Coding! 🎉
 
-This is an **open-source project** - feel free to use, enhance, and extend this project further!
-
-If you have any questions or want to share your work, reach out via GitHub or my portfolio at [https://www.arnobmahmud.com](https://www.arnobmahmud.com).
-
-**Enjoy building and learning!** 🚀
-
-Thank you! 😊
 
 ---
